@@ -1,5 +1,21 @@
 [
   {
+    "id": "arbol-navidad-plaza-armas-2026-11-30",
+    "fecha": "2026-11-30",
+    "fecha_alt": null,
+    "fecha_texto": "lun 30 nov",
+    "evento": "Encendido del árbol de Navidad en Plaza de Armas (\"La Navidad Brilla en Santiago\")",
+    "tipo": "Cultural",
+    "probabilidad": "Confirmado",
+    "nivel": 4,
+    "impacto": "Corte acotado en el eje Monjitas-Catedral junto a Plaza de Armas durante todo el día; sin cortes anunciados en la Alameda",
+    "hora": "Tránsito suspendido desde las 07:47, todo el día sin hora de reapertura; ceremonia de encendido a las 19:30 (La Tercera indica 20:00)",
+    "cortes": "Transporte Informa: tránsito suspendido en Monjitas-Catedral entre San Antonio y Bandera por la instalación del árbol de Navidad en Plaza de Armas.",
+    "nota": "Actividad de la Municipalidad de Santiago. Corte informado oficialmente por Transporte Informa para hoy; impacto local, no afecta ejes principales. Estación Plaza de Armas (L3 y L5) sin cierres anunciados.",
+    "fuente_nombre": "CNN Chile (cita a Transporte Informa)",
+    "fuente": "https://www.cnnchile.com/pais/suspenden-transito-en-el-centro-de-santiago-por-instalacion-de-arbol-de-navidad-en-la-plaza-de-armas/"
+  },
+  {
     "id": "corrida-gana-santiago-2026-12-06",
     "fecha": "2026-12-06",
     "fecha_alt": null,
