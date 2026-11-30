@@ -1,21 +1,5 @@
 [
   {
-    "id": "paris-parade-2026-11-29",
-    "fecha": "2026-11-29",
-    "fecha_alt": null,
-    "fecha_texto": "dom 29 nov",
-    "evento": "Paris Parade 2026 (desfile navideño)",
-    "tipo": "Evento masivo",
-    "probabilidad": "Confirmado",
-    "nivel": 4,
-    "impacto": "Eje Providencia-Alameda cerrado en ambos sentidos entre Manuel Montt y Manuel Rodríguez de 08:00 a ~16:30; desvíos de buses",
-    "hora": "Cortes desde las 20:00 del sáb 28 (montaje); cierre total del eje de 08:00 a ~16:30 del dom 29; desfile desde las 11:00",
-    "cortes": "Sáb 28: desde las 20:00 se ocupa la pista de buses de Providencia al poniente entre Huelén y Puente del Arzobispo; desde las 22:00, Huelén al sur cerrada; en la madrugada, corte total de Providencia al poniente entre Manuel Montt y Puente del Arzobispo. Dom 29, 08:00 a ~16:30: eje Providencia-Alameda cerrado en ambos sentidos entre Manuel Montt y Manuel Rodríguez; también cerradas Zenteno, Lord Cochrane y Padre Alonso de Ovalle. Alternativas: Blanco Encalada, Matta, Bellavista, Andrés Bello, Cardenal Caro y Balmaceda. Red Movilidad: segregación de la pista de buses desde las 20:00 del sáb 28 hasta las 02:00 del dom 29, y desvíos de recorridos de 08:00 a 16:00 del dom 29.",
-    "nota": "15ª edición: unos 3 km desde Av. Salvador (Metro Salvador) por el eje Providencia-Alameda hasta las inmediaciones de La Moneda, desde las 11:00. \"Confirmado\": Transporte Informa publicó el plan de cortes y Red Movilidad los desvíos de buses (revisado 29 nov, 14:54); hoy es el desfile, con reapertura del eje prevista cerca de las 16:30.",
-    "fuente_nombre": "BioBioChile (28 nov)",
-    "fuente": "https://www.biobiochile.cl/noticias/bbcl-explica/bbcl-explica-notas/2026/11/28/paris-parade-2026-horario-recorrido-y-cortes-de-transito-para-el-desfile-de-este-domingo-en-santiago.shtml"
-  },
-  {
     "id": "corrida-gana-santiago-2026-12-06",
     "fecha": "2026-12-06",
     "fecha_alt": null,
@@ -25,9 +9,9 @@
     "probabilidad": "Muy probable",
     "nivel": 3,
     "impacto": "Cierres en la Alameda y calles del Barrio Cívico durante la mañana del domingo; desvíos de buses",
-    "hora": "Largada desde las 08:30",
+    "hora": "Desde las 07:00 según Punto Ticket (largadas 21K 07:30, 10K 07:45, 5K 09:45); otras guías indican largada a las 08:30",
     "cortes": "Plan 2026 no publicado. Precedente 2025 (dom 2 nov): Alameda calzada sur cerrada entre Paseo Bulnes y Ramón Corvalán, con circuitos por Paseo Bulnes, Nataniel Cox, Ramón Corvalán y Ejército.",
-    "nota": "Corrida gratuita del Gobierno de Santiago con Caja Los Andes, con 20 mil cupos; largada frente a La Moneda (Plaza Bulnes) y base en la Plaza de la Ciudadanía. Nivel basado en el precedente 2025; plan de cortes 2026 aún no publicado (revisado 29 nov, 14:54).",
+    "nota": "Corrida gratuita del Gobierno de Santiago con Caja Los Andes, con 20 mil cupos (5, 10 y 21 km por la Alameda); largada en el Paseo Bulnes (Parque de las Culturas) frente a La Moneda y base en la Plaza de la Ciudadanía. Nivel basado en el precedente 2025; plan de cortes 2026 aún no publicado (revisado 30 nov).",
     "fuente_nombre": "Código Runner",
     "fuente": "https://codigorunner.cl/iv-corrida-gana-santiago-2026-guia-de-la-corrida-gratuita-mas-grande-de-la-region-metropolitana/"
   },
@@ -43,7 +27,7 @@
     "impacto": "Si se repite: perímetro cerrado en torno a la Torre Entel desde la tarde y estación La Moneda cerrada",
     "hora": "Precedente: cortes de 15:00 del 31 dic a 07:00 del 1 ene; show de 20:00 a 00:30",
     "cortes": "Precedente 2025-26: perímetro Exposición, Huérfanos, Vicuña Mackenna y Tarapacá-Sazié; cierres graduales desde las 17:00 de las calles que cruzan la Alameda; Metro L1 extendido hasta la 01:30 y estación La Moneda cerrada desde las 15:00.",
-    "nota": "Aún sin anuncio oficial del show 2026-27; 24horas informó que el concejo municipal garantizó el evento para 2027 y 2028, sin programa publicado. El de 2025-26 volvió tras siete años y se anunció a comienzos de diciembre.",
+    "nota": "Aún sin anuncio oficial del show 2026-27; 24horas informó que el concejo municipal garantizó el evento para 2027 y 2028, sin programa publicado. El de 2025-26 volvió tras siete años y se anunció a comienzos de diciembre. Sin anuncio al 30 nov.",
     "fuente_nombre": "El Dínamo (cortes 2025-26)",
     "fuente": "https://www.eldinamo.cl/pais/2025/12/29/cuales-son-los-cortes-y-desvios-de-transito-por-los-fuegos-artificiales-de-ano-nuevo-en-la-torre-entel/"
   },
