@@ -1,21 +1,5 @@
 [
   {
-    "id": "arbol-navidad-plaza-armas-2026-11-30",
-    "fecha": "2026-11-30",
-    "fecha_alt": null,
-    "fecha_texto": "lun 30 nov",
-    "evento": "Encendido del árbol de Navidad en Plaza de Armas (\"La Navidad Brilla en Santiago\")",
-    "tipo": "Cultural",
-    "probabilidad": "Confirmado",
-    "nivel": 4,
-    "impacto": "Corte acotado en el eje Monjitas-Catedral junto a Plaza de Armas durante todo el día; sin cortes anunciados en la Alameda",
-    "hora": "Tránsito suspendido desde las 07:47, todo el día sin hora de reapertura; ceremonia de encendido a las 19:30 (La Tercera indica 20:00)",
-    "cortes": "Transporte Informa: tránsito suspendido en Monjitas-Catedral entre San Antonio y Bandera por la instalación del árbol de Navidad en Plaza de Armas.",
-    "nota": "Actividad de la Municipalidad de Santiago. Corte informado oficialmente por Transporte Informa para hoy; impacto local, no afecta ejes principales. Estación Plaza de Armas (L3 y L5) sin cierres anunciados.",
-    "fuente_nombre": "CNN Chile (cita a Transporte Informa)",
-    "fuente": "https://www.cnnchile.com/pais/suspenden-transito-en-el-centro-de-santiago-por-instalacion-de-arbol-de-navidad-en-la-plaza-de-armas/"
-  },
-  {
     "id": "corrida-gana-santiago-2026-12-06",
     "fecha": "2026-12-06",
     "fecha_alt": null,
@@ -27,7 +11,7 @@
     "impacto": "Cierres en la Alameda y calles del Barrio Cívico durante la mañana del domingo; desvíos de buses",
     "hora": "Desde las 07:00 según Punto Ticket (largadas 21K 07:30, 10K 07:45, 5K 09:45); otras guías indican largada a las 08:30",
     "cortes": "Plan 2026 no publicado. Precedente 2025 (dom 2 nov): Alameda calzada sur cerrada entre Paseo Bulnes y Ramón Corvalán, con circuitos por Paseo Bulnes, Nataniel Cox, Ramón Corvalán y Ejército.",
-    "nota": "Corrida gratuita del Gobierno de Santiago con Caja Los Andes, con 20 mil cupos (5, 10 y 21 km por la Alameda); largada en el Paseo Bulnes (Parque de las Culturas) frente a La Moneda y base en la Plaza de la Ciudadanía. Nivel basado en el precedente 2025; plan de cortes 2026 aún no publicado (revisado 30 nov).",
+    "nota": "Corrida gratuita del Gobierno de Santiago con Caja Los Andes; los 20 mil cupos (5, 10 y 21 km por la Alameda) están agotados. Largada en el Paseo Bulnes (Parque de las Culturas) frente a La Moneda y base en la Plaza de la Ciudadanía. Nivel basado en el precedente 2025; mapas y plan de cortes 2026 aún no publicados (revisado 1 dic).",
     "fuente_nombre": "Código Runner",
     "fuente": "https://codigorunner.cl/iv-corrida-gana-santiago-2026-guia-de-la-corrida-gratuita-mas-grande-de-la-region-metropolitana/"
   },
@@ -43,7 +27,7 @@
     "impacto": "Si se repite: perímetro cerrado en torno a la Torre Entel desde la tarde y estación La Moneda cerrada",
     "hora": "Precedente: cortes de 15:00 del 31 dic a 07:00 del 1 ene; show de 20:00 a 00:30",
     "cortes": "Precedente 2025-26: perímetro Exposición, Huérfanos, Vicuña Mackenna y Tarapacá-Sazié; cierres graduales desde las 17:00 de las calles que cruzan la Alameda; Metro L1 extendido hasta la 01:30 y estación La Moneda cerrada desde las 15:00.",
-    "nota": "Aún sin anuncio oficial del show 2026-27; 24horas informó que el concejo municipal garantizó el evento para 2027 y 2028, sin programa publicado. El de 2025-26 volvió tras siete años y se anunció a comienzos de diciembre. Sin anuncio al 30 nov.",
+    "nota": "Aún sin anuncio oficial del show 2026-27; 24horas informó que el concejo municipal garantizó el evento para 2027 y 2028, sin programa publicado. El de 2025-26 volvió tras siete años y se anunció a comienzos de diciembre. Sin anuncio al 1 dic.",
     "fuente_nombre": "El Dínamo (cortes 2025-26)",
     "fuente": "https://www.eldinamo.cl/pais/2025/12/29/cuales-son-los-cortes-y-desvios-de-transito-por-los-fuegos-artificiales-de-ano-nuevo-en-la-torre-entel/"
   },
