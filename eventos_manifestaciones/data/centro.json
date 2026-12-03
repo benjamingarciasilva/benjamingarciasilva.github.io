@@ -6,14 +6,14 @@
     "fecha_texto": "dom 6 dic",
     "evento": "IV Corrida Gana Santiago (5, 10 y 21 km)",
     "tipo": "Evento masivo",
-    "probabilidad": "Muy probable",
-    "nivel": 3,
-    "impacto": "Cierres en la Alameda y calles del Barrio Cívico durante la mañana del domingo; desvíos de buses",
-    "hora": "Desde las 07:00 según Punto Ticket (largadas 21K 07:30, 10K 07:45, 5K 09:45); otras guías indican largada a las 08:30",
-    "cortes": "Plan 2026 no publicado. Precedente 2025 (dom 2 nov): Alameda calzada sur cerrada entre Paseo Bulnes y Ramón Corvalán, con circuitos por Paseo Bulnes, Nataniel Cox, Ramón Corvalán y Ejército.",
-    "nota": "Corrida gratuita del Gobierno de Santiago con Caja Los Andes; los 20 mil cupos (5, 10 y 21 km por la Alameda) están agotados. Largada en el Paseo Bulnes (Parque de las Culturas) frente a La Moneda y base en la Plaza de la Ciudadanía. Nivel basado en el precedente 2025; mapas y plan de cortes 2026 aún no publicados (revisado 3 dic).",
-    "fuente_nombre": "Código Runner",
-    "fuente": "https://codigorunner.cl/iv-corrida-gana-santiago-2026-guia-de-la-corrida-gratuita-mas-grande-de-la-region-metropolitana/"
+    "probabilidad": "Confirmado",
+    "nivel": 4,
+    "impacto": "Cortes en la Alameda y calles del Barrio Cívico durante la mañana del domingo; desvíos de buses",
+    "hora": "Largadas 21K y 10K 07:30 (Gobierno de Santiago); 5K más tarde (Punto Ticket indicaba 09:45). Cortes desde la madrugada y reapertura progresiva al terminar cada recorrido",
+    "cortes": "Gobierno de Santiago publicó el 3 dic los recorridos y cortes: los tres circuitos van por la Alameda; el 5K retorna a la meta a la altura de Av. Manuel Rodríguez y el 10K y 21K se extienden al poniente hasta Av. Alberto Hurtado. Detalle calle por calle no verificado. Precedente 2025 (dom 2 nov): Alameda calzada sur cerrada entre Paseo Bulnes y Ramón Corvalán, con circuitos por Paseo Bulnes, Nataniel Cox, Ramón Corvalán y Ruiz Tagle.",
+    "nota": "Corrida gratuita del Gobierno de Santiago con Caja Los Andes; 20 mil cupos agotados. Largada en el Paseo Bulnes frente a La Moneda y base en la Plaza de la Ciudadanía. Recorridos y cortes oficiales presentados el jue 3 dic; las autoridades piden planificar traslados y preferir transporte público.",
+    "fuente_nombre": "Gobierno de Santiago (3 dic)",
+    "fuente": "https://www.gobiernosantiago.cl/2026/12/03/corrida-gana-santiago-presentan-recorridos-y-cortes-de-calles-para-este-domingo/"
   },
   {
     "id": "ano-nuevo-torre-entel-2026-12-31",
@@ -27,7 +27,7 @@
     "impacto": "Si se repite: perímetro cerrado en torno a la Torre Entel desde la tarde y estación La Moneda cerrada",
     "hora": "Precedente: cortes de 15:00 del 31 dic a 07:00 del 1 ene; show de 20:00 a 00:30",
     "cortes": "Precedente 2025-26: perímetro Exposición, Huérfanos, Vicuña Mackenna y Tarapacá-Sazié; cierres graduales desde las 17:00 de las calles que cruzan la Alameda; Metro L1 extendido hasta la 01:30 y estación La Moneda cerrada desde las 15:00.",
-    "nota": "Aún sin anuncio oficial del show 2026-27; 24horas informó que el concejo municipal garantizó el evento para 2027 y 2028, sin programa publicado. El de 2025-26 volvió tras siete años y se anunció a comienzos de diciembre. Sin anuncio al 3 dic.",
+    "nota": "Aún sin anuncio oficial del show 2026-27; 24horas informó que el concejo municipal garantizó el evento para 2027 y 2028, sin programa publicado. El de 2025-26 volvió tras siete años y se anunció a comienzos de diciembre. Sin anuncio al 3 dic (tarde).",
     "fuente_nombre": "El Dínamo (cortes 2025-26)",
     "fuente": "https://www.eldinamo.cl/pais/2025/12/29/cuales-son-los-cortes-y-desvios-de-transito-por-los-fuegos-artificiales-de-ano-nuevo-en-la-torre-entel/"
   },
