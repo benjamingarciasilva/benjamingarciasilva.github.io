@@ -1,21 +1,5 @@
 [
   {
-    "id": "macha-bloque-depresivo-2026-12-11",
-    "fecha": "2026-12-11",
-    "fecha_alt": null,
-    "fecha_texto": "vie 11 dic",
-    "evento": "Macha y el Bloque Depresivo",
-    "tipo": "Concierto",
-    "probabilidad": "Muy probable",
-    "nivel": 3,
-    "grecia": "Congestión en Grecia por cierres en torno al estadio en día hábil; plan aún no publicado",
-    "hora": "20:00",
-    "cortes": "Metro (anuncio para vie 11 y sáb 12 dic): L3 y L6 extienden su servicio en dos horas, hasta la 01:00; ingreso habilitado en Ñuble, Estadio Nacional y Ñuñoa. Plan de cortes viales no publicado; precedente BTS (14-17 oct 2026): cierres progresivos desde las 07:00 en Pedro de Valdivia (ambos sentidos) y Marathon (calzada oriente) entre Av. Grecia y Guillermo Mann; Carlos Dittborn reservada para buses.",
-    "nota": "Hoy. Anunciado el 2 sep para el Estadio Nacional; agotado, por lo que se sumó una segunda fecha el sáb 12 dic. Emol (26 nov) ratifica los conciertos pese al cierre de la cancha para el fútbol. Metro ya anunció horario extendido para ambas noches, pero la Delegación y Ñuñoa aún no publican el plan de cortes viales (revisado 11 dic); nivel basado en precedentes.",
-    "fuente_nombre": "Metro de Santiago",
-    "fuente": "https://www.metro.cl/noticias/metro-extendera-su-horario-por-conciertos-de-macha-y-el-bloque-depresivo-en-el-estadio-nacional"
-  },
-  {
     "id": "macha-bloque-depresivo-2026-12-12",
     "fecha": "2026-12-12",
     "fecha_alt": null,
@@ -24,10 +8,10 @@
     "tipo": "Concierto",
     "probabilidad": "Muy probable",
     "nivel": 3,
-    "grecia": "Congestión en Grecia por cierres en torno al estadio; plan aún no publicado",
+    "grecia": "Congestión en Grecia por cierres en torno al estadio desde la tarde; plan aún no publicado",
     "hora": "20:00",
     "cortes": "Metro (anuncio para vie 11 y sáb 12 dic): L3 y L6 extienden su servicio en dos horas, hasta la 01:00; ingreso habilitado en Ñuble, Estadio Nacional y Ñuñoa. Plan de cortes viales no publicado; precedente BTS (14-17 oct 2026): cierres progresivos desde las 07:00 en Pedro de Valdivia (ambos sentidos) y Marathon (calzada oriente) entre Av. Grecia y Guillermo Mann; Carlos Dittborn reservada para buses.",
-    "nota": "Segunda fecha anunciada el 3 sep tras agotarse la del 11 dic; Punto Ticket la lista a las 20:00 en el Estadio Nacional y abrió nuevas localidades solo para esta noche (24horas). Metro ya anunció horario extendido; plan de cortes viales aún no publicado (revisado 11 dic).",
+    "nota": "Hoy. Segunda fecha anunciada el 3 sep tras agotarse la del vie 11 dic; ambas noches agotadas. Metro anunció horario extendido en L3 y L6 hasta la 01:00 (salida por Plaza Egaña y Ñuñoa en L3; Los Leones, Ñuñoa y Estadio Nacional en L6). La Delegación y Ñuñoa no han publicado plan de cortes viales (revisado 12 dic); nivel basado en precedentes.",
     "fuente_nombre": "Metro de Santiago",
     "fuente": "https://www.metro.cl/noticias/metro-extendera-su-horario-por-conciertos-de-macha-y-el-bloque-depresivo-en-el-estadio-nacional"
   },
@@ -42,10 +26,26 @@
     "nivel": 2,
     "grecia": "Recorrido no publicado; posible efecto acotado en el entorno del parque en la mañana",
     "hora": "Largada desde 08:30; festival de cierre desde ~11:00",
-    "cortes": "Recorrido y plan de cortes aún no publicados (revisado 11 dic).",
-    "nota": "Corrida de 3, 5 y 10 km con 6 mil cupos; salida y meta en la pista atlética Mario Recordón del Parque Estadio Nacional. Festival de cierre con Francisca Valenzuela; retiro de kits vie 11 y sáb 12 dic (10:00-20:00) en el parque. La final de Copa Chile U. de Chile-Colo Colo de ese mismo domingo (18:00) se juega en El Teniente de Rancagua, no en el Nacional.",
+    "cortes": "Recorrido y plan de cortes aún no publicados (revisado 12 dic); carreras de 3, 5 y 10 km en torno al Parque Estadio Nacional.",
+    "nota": "Corrida de 3, 5 y 10 km con 6 mil cupos; salida y meta en la pista atlética Mario Recordón del Parque Estadio Nacional. Festival de cierre con Francisca Valenzuela; retiro de kits vie 11 y sáb 12 dic en el parque. La final de Copa Chile U. de Chile-Colo Colo de ese domingo (18:00) se juega en El Teniente de Rancagua: el Nacional se descartó por el estado de la cancha y los conciertos del 11 y 12 dic (Emol, 9 dic).",
     "fuente_nombre": "G5 Noticias",
     "fuente": "https://g5noticias.cl/2026/11/05/francisca-valenzuela-encabezara-el-festival-de-cierre-de-smart-fit-run-2026/"
+  },
+  {
+    "id": "concierto-sinfonico-2026-12-19",
+    "fecha": "2026-12-19",
+    "fecha_alt": null,
+    "fecha_texto": "sáb 19 dic",
+    "evento": "Concierto sinfónico gratuito (Orquesta Sinfónica Nacional y Coro Sinfónico U. de Chile)",
+    "tipo": "Evento masivo",
+    "probabilidad": "Muy probable",
+    "nivel": 3,
+    "grecia": "Llegada masiva al estadio en la tarde del sábado; congestión esperable en Grecia, plan aún no publicado",
+    "hora": "19:30",
+    "cortes": "Plan de cortes no publicado (revisado 12 dic). No se encontraron cortes documentados para las ediciones anteriores (sáb 21 dic 2024, Novena de Beethoven, más de 35 mil personas; sáb 17 ene 2026, Carmina Burana, unas 40 mil); Metro fue transporte oficial en 2026.",
+    "nota": "Nuevo. Tercera edición del concierto gratuito de la U. de Chile en el Nacional, dirigido por Ari Rasilainen (Verdi, Puccini, Wagner, Bizet y Soro); se esperan más de 35 mil personas; entradas nominativas en Puntoticket. Sin precedente documentado de cortes, el nivel sigue la regla general de evento masivo confirmado en el Nacional.",
+    "fuente_nombre": "Radio Agricultura (7 dic)",
+    "fuente": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/concierto-sinfonico-nacional-llegara-al-estadio-nacional-conoce-cuando-y-como-descargar-entradas-gratis_20261207/"
   },
   {
     "id": "karol-g-2027-01-28",
@@ -59,7 +59,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía en día hábil; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "Anunciado el 21 abr 2026 para el Estadio Nacional; Punto Ticket lista cuatro noches (28 al 31 ene 2027), con la del 30 agotada. Emol (26 nov) confirma que Karol G tendrá cuatro presentaciones en el Nacional a fines de enero pese a la resiembra de la cancha. Nivel basado en el precedente 2024; plan 2027 aún no publicado (revisado 11 dic).",
+    "nota": "Anunciado el 21 abr 2026 para el Estadio Nacional; Punto Ticket lista cuatro noches (28 al 31 ene 2027), con la del 30 agotada. Emol (26 nov) confirma que Karol G tendrá cuatro presentaciones en el Nacional a fines de enero pese a la resiembra de la cancha. Nivel basado en el precedente 2024; plan 2027 aún no publicado (revisado 12 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   },
@@ -75,7 +75,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía en día hábil; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "2ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 11 dic).",
+    "nota": "2ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 12 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   },
@@ -91,7 +91,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "3ª noche de cuatro en el Estadio Nacional (Punto Ticket); fecha agotada. Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 11 dic).",
+    "nota": "3ª noche de cuatro en el Estadio Nacional (Punto Ticket); fecha agotada. Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 12 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   },
@@ -107,7 +107,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "4ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 11 dic).",
+    "nota": "4ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 12 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   }
