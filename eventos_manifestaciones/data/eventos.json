@@ -1,21 +1,5 @@
 [
   {
-    "id": "smartfit-run-2026-12-13",
-    "fecha": "2026-12-13",
-    "fecha_alt": null,
-    "fecha_texto": "dom 13 dic",
-    "evento": "Smart Fit Run 2026",
-    "tipo": "Carrera",
-    "probabilidad": "Probable",
-    "nivel": 2,
-    "grecia": "Recorrido no publicado; posible efecto acotado en el entorno del parque en la mañana",
-    "hora": "Largada desde 08:30; festival de cierre desde ~11:00",
-    "cortes": "Recorrido y plan de cortes aún no publicados (revisado 13 dic); carreras de 3, 5 y 10 km en torno al Parque Estadio Nacional.",
-    "nota": "Hoy. Corrida de 3, 5 y 10 km con 6 mil cupos; salida y meta en la pista atlética Mario Recordón del Parque Estadio Nacional. Festival de cierre con Francisca Valenzuela. Primera edición en Chile, sin precedente de cortes; ni Ñuñoa ni la Delegación publicaron desvíos (revisado 13 dic). La final de Copa Chile U. de Chile-Colo Colo de hoy (18:00) se juega en El Teniente de Rancagua, no en el Nacional.",
-    "fuente_nombre": "G5 Noticias",
-    "fuente": "https://g5noticias.cl/2026/11/05/francisca-valenzuela-encabezara-el-festival-de-cierre-de-smart-fit-run-2026/"
-  },
-  {
     "id": "concierto-sinfonico-2026-12-19",
     "fecha": "2026-12-19",
     "fecha_alt": null,
@@ -26,7 +10,7 @@
     "nivel": 3,
     "grecia": "Llegada masiva al estadio en la tarde del sábado; congestión esperable en Grecia, plan aún no publicado",
     "hora": "19:30",
-    "cortes": "Plan de cortes no publicado (revisado 13 dic). No se encontraron cortes documentados para las ediciones anteriores (sáb 21 dic 2024, Novena de Beethoven, más de 35 mil personas; sáb 17 ene 2026, Carmina Burana, unas 40 mil); Metro fue transporte oficial en 2026.",
+    "cortes": "Plan de cortes no publicado (revisado 14 dic). No se encontraron cortes documentados para las ediciones anteriores (sáb 21 dic 2024, Novena de Beethoven, más de 35 mil personas; sáb 17 ene 2026, Carmina Burana, unas 40 mil); Metro fue transporte oficial en 2026.",
     "nota": "Tercera edición del concierto gratuito de la U. de Chile en el Nacional, dirigido por Ari Rasilainen (Verdi, Puccini, Wagner, Bizet y Soro); se esperan más de 35 mil personas; entradas nominativas en Puntoticket (público general desde el vie 11 dic, máximo dos por persona, ingreso con cédula). Sin precedente documentado de cortes, el nivel sigue la regla general de evento masivo confirmado en el Nacional.",
     "fuente_nombre": "Radio Agricultura (7 dic)",
     "fuente": "https://www.radioagricultura.cl/entretencion/hoy-se-sale/concierto-sinfonico-nacional-llegara-al-estadio-nacional-conoce-cuando-y-como-descargar-entradas-gratis_20261207/"
@@ -43,7 +27,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía en día hábil; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "Anunciado el 21 abr 2026 para el Estadio Nacional; Punto Ticket lista cuatro noches (28 al 31 ene 2027), con la del 30 agotada. Emol (26 nov) confirma que Karol G tendrá cuatro presentaciones en el Nacional a fines de enero pese a la resiembra de la cancha. Nivel basado en el precedente 2024; plan 2027 aún no publicado (revisado 13 dic).",
+    "nota": "Anunciado el 21 abr 2026 para el Estadio Nacional; Punto Ticket lista cuatro noches (28 al 31 ene 2027), con la del 30 agotada. Emol (26 nov) confirma que Karol G tendrá cuatro presentaciones en el Nacional a fines de enero pese a la resiembra de la cancha. Nivel basado en el precedente 2024; plan 2027 aún no publicado (revisado 14 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   },
@@ -59,7 +43,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía en día hábil; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "2ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 13 dic).",
+    "nota": "2ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 14 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   },
@@ -75,7 +59,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "3ª noche de cuatro en el Estadio Nacional (Punto Ticket); fecha agotada. Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 13 dic).",
+    "nota": "3ª noche de cuatro en el Estadio Nacional (Punto Ticket); fecha agotada. Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 14 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   },
@@ -91,7 +75,7 @@
     "grecia": "Cierre perimetral esperable en torno al estadio, con Grecia cortada desde el mediodía; plan aún no publicado",
     "hora": "Hora del show por confirmar (nocturno)",
     "cortes": "Precedente 2024 (vie 19 a dom 21 abr, Karol G en el Nacional): cierre perimetral de 12:00 a 01:00 entre José Domingo Cañas (norte), José Pedro Alessandri (oriente), Rodrigo de Araya (sur) y San Eugenio (poniente), que incluye Av. Grecia; Metro L6 con horario extendido hasta la 01:30.",
-    "nota": "4ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 13 dic).",
+    "nota": "4ª noche de cuatro en el Estadio Nacional (Punto Ticket). Nivel basado en el precedente 2024 (tres noches seguidas con el mismo cierre perimetral); plan 2027 aún no publicado (revisado 14 dic).",
     "fuente_nombre": "Punto Ticket",
     "fuente": "https://www.puntoticket.com/karol-g"
   }
