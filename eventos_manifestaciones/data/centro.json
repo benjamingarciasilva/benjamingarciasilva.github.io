@@ -26,9 +26,9 @@
     "nivel": 1,
     "impacto": "Sin cortes anunciados; solo si se programan espectáculos gratuitos en la calle",
     "hora": "Por confirmar",
-    "cortes": "Programación callejera aún no anunciada. Ediciones anteriores incluyeron marionetas gigantes y pasacalles por el centro, con cortes acotados.",
-    "nota": "Programación 2027 lanzada en noviembre (más de 90 obras de 16 países, 3 al 24 ene, en salas y espacios públicos de Santiago y regiones), pero lo anunciado en Santiago es en salas (GAM, Matucana 100, Teatro Nescafé de las Artes, CA660); el único pasacalle gratuito anunciado es en Concepción (sáb 30 ene). Sin funciones callejeras en el centro confirmadas al 17 dic.",
-    "fuente_nombre": "Emol (8 oct)",
-    "fuente": "https://www.emol.com/noticias/Espectaculos/2026/10/08/1213633/teatro-a-mil-2027.html"
+    "cortes": "Sin funciones callejeras en el centro con fecha y lugar publicados. Precedente enero 2026: el festival se inauguró en el centro de Santiago con el pasacalle «El gigante y los niños Wara Wara»; no hay registro de cortes publicados para esa función.",
+    "nota": "El 16 dic el festival anunció su programación gratuita 2027: 122 funciones en 43 comunas (25 de la RM), en calles, plazas y otros espacios públicos, con Santiago entre las comunas; vuelve «El gigante y los niños Wara Wara» (La Patogallina, 9 funciones) y se estrena el pasacalle «Mi amigo Ptero». Fechas y lugares en la comuna de Santiago aún no aparecen en prensa (revisado 17 dic); se mantiene en nivel 1 hasta que se publique un pasacalle por el centro.",
+    "fuente_nombre": "El Mostrador (17 dic)",
+    "fuente": "https://www.elmostrador.cl/cultura/2026/12/17/teatro-a-mil-2027-desplegara-122-funciones-gratuitas-en-43-comunas-del-pais"
   }
 ]
