@@ -1,34 +1,34 @@
 [
- {
-  "id": "ano-nuevo-torre-entel-2026-12-31",
-  "fecha": "2026-12-31",
-  "fecha_alt": null,
-  "fecha_texto": "jue 31 dic",
-  "evento": "Año Nuevo en la Torre Entel",
-  "tipo": "Evento masivo",
-  "probabilidad": "Muy probable",
-  "nivel": 3,
-  "impacto": "Show confirmado: perímetro cerrado en torno a la Torre Entel desde la tarde, Alameda cortada y estación La Moneda cerrada, según el precedente",
-  "hora": "Precedente 2025-26: Alameda cerrada desde las 12:00 (Mac Iver-Dieciocho), perímetro desde las 15:00 hasta las 07:00 del 1 ene; show de 20:00 a 00:30",
-  "cortes": "Plan 2026-27 aún no publicado. Precedente 2025-26 (mié 31 dic): Alameda suspendida desde las 12:00 entre Mac Iver y Dieciocho; perímetro Exposición, Huérfanos, Vicuña Mackenna y Tarapacá-Sazié; cierres graduales desde las 17:00 de las calles que cruzan la Alameda; Metro L1 extendido hasta la 01:30 y estación La Moneda cerrada desde las 15:00.",
-  "nota": "Entel confirmó el 11 dic el show de Año Nuevo 2027, gratuito, otra vez con la francesa Groupe F: 1.000 drones y 7.000 disparos en 337 puntos de la torre, transmitido por Mega. El lun 14 dic anunció a los artistas (Ráfaga, Zúmbale Primo, Amigo de Artistas y DJ Pablito Pesadilla) y proyecta cerca de 400 mil personas en el eje Alameda; horarios, accesos y cortes aún no publicados (revisado 20 dic). Nivel basado en el precedente 2025-26 (cortes en la Alameda y cierre de la estación La Moneda).",
-  "fuente_nombre": "El Dínamo (15 dic)",
-  "fuente": "https://www.eldinamo.cl/presentado-por/2026/12/15/la-torre-entel-recibira-el-2027-al-ritmo-de-rafaga-zumbale-primo-y-otros-artistas-nacionales/"
- },
- {
-  "id": "teatro-a-mil-2027-01-03",
-  "fecha": "2027-01-03",
-  "fecha_alt": null,
-  "fecha_texto": "dom 3 ene",
-  "evento": "Festival Teatro a Mil 2027 (3 al 24 ene)",
-  "tipo": "Cultural",
-  "probabilidad": "Baja",
-  "nivel": 1,
-  "impacto": "Sin cortes anunciados; solo si se programan espectáculos gratuitos en la calle",
-  "hora": "Por confirmar",
-  "cortes": "Sin funciones callejeras en el centro con fecha y lugar publicados. Precedente enero 2026: el festival se inauguró en el centro de Santiago con el pasacalle «El gigante y los niños Wara Wara»; no hay registro de cortes publicados para esa función.",
-  "nota": "El 16 dic el festival anunció su programación gratuita 2027: 122 funciones en 43 comunas (25 de la RM), en calles, plazas y otros espacios públicos, con Santiago entre las comunas; vuelve «El gigante y los niños Wara Wara» (La Patogallina, 9 funciones) y se estrena el pasacalle «Mi amigo Ptero». Fechas y lugares en la comuna de Santiago aún no aparecen en prensa (revisado 20 dic); se mantiene en nivel 1 hasta que se publique un pasacalle por el centro.",
-  "fuente_nombre": "El Mostrador (17 dic)",
-  "fuente": "https://www.elmostrador.cl/cultura/2026/12/17/teatro-a-mil-2027-desplegara-122-funciones-gratuitas-en-43-comunas-del-pais"
- }
+  {
+    "id": "ano-nuevo-torre-entel-2026-12-31",
+    "fecha": "2026-12-31",
+    "fecha_alt": null,
+    "fecha_texto": "jue 31 dic",
+    "evento": "Año Nuevo en la Torre Entel",
+    "tipo": "Evento masivo",
+    "probabilidad": "Muy probable",
+    "nivel": 3,
+    "impacto": "Show confirmado: perímetro cerrado en torno a la Torre Entel desde la tarde, Alameda cortada y estación La Moneda cerrada, según el precedente",
+    "hora": "Precedente 2025-26: Alameda cerrada desde las 12:00 (Mac Iver-Dieciocho), perímetro desde las 15:00 hasta las 07:00 del 1 ene; show de 20:00 a 00:30",
+    "cortes": "Plan 2026-27 aún no publicado. Precedente 2025-26 (mié 31 dic): Alameda suspendida desde las 12:00 entre Mac Iver y Dieciocho; perímetro Exposición, Huérfanos, Vicuña Mackenna y Tarapacá-Sazié; cierres graduales desde las 17:00 de las calles que cruzan la Alameda; Metro L1 extendido hasta la 01:30 y estación La Moneda cerrada desde las 15:00.",
+    "nota": "Entel confirmó el 11 dic el show de Año Nuevo 2027, gratuito, otra vez con la francesa Groupe F: 1.000 drones y 7.000 disparos en 337 puntos de la torre, transmitido por Mega. El lun 14 dic anunció a los artistas (Ráfaga, Zúmbale Primo, Amigo de Artistas y DJ Pablito Pesadilla) y proyecta cerca de 400 mil personas en el eje Alameda; horarios, accesos y cortes aún no publicados (revisado 21 dic). Nivel basado en el precedente 2025-26 (cortes en la Alameda y cierre de la estación La Moneda).",
+    "fuente_nombre": "El Dínamo (15 dic)",
+    "fuente": "https://www.eldinamo.cl/presentado-por/2026/12/15/la-torre-entel-recibira-el-2027-al-ritmo-de-rafaga-zumbale-primo-y-otros-artistas-nacionales/"
+  },
+  {
+    "id": "teatro-a-mil-2027-01-03",
+    "fecha": "2027-01-03",
+    "fecha_alt": null,
+    "fecha_texto": "dom 3 ene",
+    "evento": "Festival Teatro a Mil 2027 (3 al 24 ene)",
+    "tipo": "Cultural",
+    "probabilidad": "Baja",
+    "nivel": 1,
+    "impacto": "Sin cortes anunciados; solo si se programan espectáculos gratuitos en la calle",
+    "hora": "Por confirmar",
+    "cortes": "Sin funciones callejeras en el centro con fecha y lugar publicados. Precedente enero 2026: el festival se inauguró en el centro de Santiago con el pasacalle «El gigante y los niños Wara Wara»; no hay registro de cortes publicados para esa función.",
+    "nota": "El 16 dic el festival anunció su programación gratuita 2027: 122 funciones en 43 comunas (25 de la RM), en calles, plazas y otros espacios públicos, con Santiago entre las comunas; vuelve «El gigante y los niños Wara Wara» (La Patogallina, 9 funciones) y se estrena el pasacalle «Mi amigo Ptero». Fechas y lugares en la comuna de Santiago aún no aparecen en prensa (revisado 21 dic); se mantiene en nivel 1 hasta que se publique un pasacalle por el centro.",
+    "fuente_nombre": "El Mostrador (17 dic)",
+    "fuente": "https://www.elmostrador.cl/cultura/2026/12/17/teatro-a-mil-2027-desplegara-122-funciones-gratuitas-en-43-comunas-del-pais"
+  }
 ]
