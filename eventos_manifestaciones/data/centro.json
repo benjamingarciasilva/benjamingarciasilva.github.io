@@ -1,5 +1,21 @@
 [
   {
+    "id": "protesta-mapocho-2026-12-21",
+    "fecha": "2026-12-21",
+    "fecha_alt": null,
+    "fecha_texto": "lun 21 dic",
+    "evento": "Protestas por la contaminación del río Mapocho («Fuera Anglo American»)",
+    "tipo": "Protesta",
+    "probabilidad": "Probable",
+    "nivel": 2,
+    "impacto": "Concentración en punto fijo frente al Ministerio del Medio Ambiente, con incidentes y dispersión; sin cortes ni cierres de Metro publicados",
+    "hora": "11:00 frente al Ministerio (San Martín 73); 18:30 frente a las oficinas de Anglo American (Las Condes); cacerolazo a las 21:00 sin lugar publicado",
+    "cortes": "Sin cortes, desvíos ni cierres de Metro anunciados. En la mañana hubo incidentes y maniobras de dispersión de Carabineros en las inmediaciones del Ministerio del Medio Ambiente (San Martín 73, cerca de la Alameda); otro grupo llegó a las cercanías de La Moneda y otro se manifestó en el puente Pío Nono.",
+    "nota": "Convocan No + Zonas de Sacrificio y otras organizaciones ambientales tras la nueva descarga de Los Bronces del sáb 19 dic y la suspensión de la mina por 10 días ordenada por la SMA. Las protestas también llegaron a una actividad del Presidente Kast en Macul. Sin nuevas convocatorias con fecha para los próximos días (revisado 21 dic, tarde).",
+    "fuente_nombre": "El Desconcierto (21 dic)",
+    "fuente": "https://eldesconcierto.cl/actualidad/crece-el-descontento-ciudadano-contaminacion-del-mapocho-llamados-manifestaciones-y-cacerolazos-n5465108"
+  },
+  {
     "id": "ano-nuevo-torre-entel-2026-12-31",
     "fecha": "2026-12-31",
     "fecha_alt": null,
