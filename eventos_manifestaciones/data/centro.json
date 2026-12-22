@@ -30,5 +30,21 @@
     "nota": "El 16 dic el festival anunció su programación gratuita 2027: 122 funciones en 43 comunas (25 de la RM), en calles, plazas y otros espacios públicos, con Santiago entre las comunas; vuelve «El gigante y los niños Wara Wara» (La Patogallina, 9 funciones) y se estrena el pasacalle «Mi amigo Ptero». Fechas y lugares en la comuna de Santiago aún no aparecen en prensa (revisado 22 dic); se mantiene en nivel 1 hasta que se publique un pasacalle por el centro.",
     "fuente_nombre": "El Mostrador (17 dic)",
     "fuente": "https://www.elmostrador.cl/cultura/2026/12/17/teatro-a-mil-2027-desplegara-122-funciones-gratuitas-en-43-comunas-del-pais"
+  },
+  {
+    "id": "marcha-paz-cuba-2027-01-04",
+    "fecha": "2027-01-04",
+    "fecha_alt": null,
+    "fecha_texto": "lun 4 ene",
+    "evento": "Marcha por la paz en apoyo a Cuba (Paseo Ahumada)",
+    "tipo": "Marcha",
+    "probabilidad": "Probable",
+    "nivel": 2,
+    "impacto": "Convocatoria acotada con punto de encuentro en el Paseo Ahumada (peatonal); posibles cortes puntuales si avanza por calles del centro",
+    "hora": "Por confirmar",
+    "cortes": "Sin recorrido, hora ni autorización de la Delegación Presidencial publicados; sin cortes anunciados.",
+    "nota": "El Movimiento de Solidaridad con Cuba en Chile convocó el 21 dic una marcha por la paz para el 4 de enero en el Paseo Ahumada, bajo la consigna «Una agresión a Cuba es una agresión a toda América Latina», ante las amenazas de EE.UU. contra la isla. Solo la informan medios cubanos o afines (Prensa Latina, Cubadebate, teleSUR); no hay cobertura de prensa chilena aún. Nivel 2 por ser una convocatoria acotada en un punto fijo.",
+    "fuente_nombre": "Prensa Latina (21 dic)",
+    "fuente": "https://www.prensa-latina.cu/2026/12/21/convocan-en-chile-marcha-por-la-paz-en-apoyo-a-cuba/"
   }
 ]
