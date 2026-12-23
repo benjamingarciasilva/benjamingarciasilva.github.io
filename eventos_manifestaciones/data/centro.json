@@ -1,5 +1,21 @@
 [
   {
+    "id": "cacerolazo-mapocho-2026-12-23",
+    "fecha": "2026-12-23",
+    "fecha_alt": null,
+    "fecha_texto": "mié 23 dic",
+    "evento": "Cacerolazo nacional y protestas por la contaminación del Mapocho",
+    "tipo": "Protesta",
+    "probabilidad": "Probable",
+    "nivel": 2,
+    "impacto": "Sin marcha convocada en el centro; posibles aglomeraciones espontáneas en la Alameda (Los Héroes, entorno de La Moneda) durante el cacerolazo, como el lun 21 dic",
+    "hora": "Cacerolazo nacional a las 21:00; protesta frente a la sede de Anglo American en Las Condes (hora no confirmada)",
+    "cortes": "Sin cortes anunciados para hoy. Precedente lun 21 dic: protesta desde las 11:00 frente al Ministerio del Medio Ambiente (San Martín), con San Martín al sur desviada en Compañía al oriente por incidentes cerca de la Alameda (Transporte Informa); en la noche, cientos de personas se reunieron de forma espontánea en la Alameda en Los Héroes y en las inmediaciones de La Moneda.",
+    "nota": "No + Zonas de Sacrificio y otras organizaciones convocaron hoy (23 dic) a un cacerolazo nacional a las 21:00 en defensa del río Mapocho y por el cierre de la mina Los Bronces, y a una protesta frente a la sede de Anglo American (Isidora Goyenechea 2800, Las Condes, fuera del centro). No hay marcha convocada ni autorizada en la comuna de Santiago. Nivel 2: convocatoria fuera del centro, con el precedente del 21 dic (desvío en San Martín y aglomeraciones en la Alameda) y sin plan de cortes.",
+    "fuente_nombre": "El Ciudadano (23 dic)",
+    "fuente": "https://www.elciudadano.com/medio-ambiente/cacerolazo-nacional-anglo-american-contaminacion-mapocho/12/23/"
+  },
+  {
     "id": "ano-nuevo-torre-entel-2026-12-31",
     "fecha": "2026-12-31",
     "fecha_alt": null,
