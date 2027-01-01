@@ -11,7 +11,7 @@
     "impacto": "Pasacalle gratuito con marioneta gigante junto al Parque Forestal, cerca de Plaza Baquedano: posibles cortes puntuales en Cardenal José María Caro durante la función",
     "hora": "20:30",
     "cortes": "Sin cortes anunciados. Precedente enero 2026: el festival se inauguró en el centro de Santiago con el pasacalle «El gigante y los niños Wara Wara»; no hay registro de cortes publicados para esa función.",
-    "nota": "Teatro a Mil (16 dic) anunció 122 funciones gratuitas en calles y plazas de 43 comunas; guías de panoramas (Meteored, Chile es TUYO) ubican el pasacalle «Mi amigo Ptero», sobre un pterodáctilo gigante que viaja en el tiempo, el dom 3 ene a las 20:30 en Cardenal José María Caro con Pío Nono, comuna de Santiago. Sube a nivel 2 por ser un espectáculo callejero con fecha y lugar en el centro, sin plan de cortes publicado; los demás pasacalles con fecha en la RM son fuera de la comuna (Quinta Normal, Independencia, Buin). Revisado 1 ene, 06:54.",
+    "nota": "Teatro a Mil (16 dic) anunció 122 funciones gratuitas en calles y plazas de 43 comunas; guías de panoramas (Meteored, Chile es TUYO) ubican el pasacalle «Mi amigo Ptero», sobre un pterodáctilo gigante que viaja en el tiempo, el dom 3 ene a las 20:30 en Cardenal José María Caro con Pío Nono, comuna de Santiago. Sube a nivel 2 por ser un espectáculo callejero con fecha y lugar en el centro, sin plan de cortes publicado; los demás pasacalles con fecha en la RM son fuera de la comuna (Quinta Normal, Independencia, Buin). Revisado 1 ene, 14:52.",
     "fuente_nombre": "Meteored (panoramas 2 y 3 ene)",
     "fuente": "https://www.meteored.cl/noticias/ocio/que-hacer-en-santiago-este-fin-de-semana-los-mejores-panoramas-para-el-2-y-3-de-enero.html"
   },
@@ -27,9 +27,41 @@
     "impacto": "Marcha convocada desde Compañía con Paseo Ahumada hacia Cancillería y La Moneda: desvíos esperables en la Alameda entre Los Héroes y Plaza Baquedano en la tarde-noche",
     "hora": "18:00",
     "cortes": "Sin recorrido ni autorización de la Delegación Presidencial publicados. Precedente 2026 (mar 29 dic, «Caminata por la Paz» por Cuba, 18:00 desde Catedral con Paseo Ahumada hasta La Moneda): Transporte Informa desvió el tránsito en ambos sentidos del eje Alameda-Providencia entre Manuel Rodríguez (Los Héroes) y Vicuña Mackenna (Plaza Baquedano) hasta cerca de las 20:00. Referencia (lun 28 dic, protesta no autorizada en Plaza Italia): cierre de la estación Baquedano desde las 18:25.",
-    "nota": "El Movimiento de Solidaridad con Cuba en Chile convoca la marcha para el lun 4 ene a las 18:00 en Compañía con Paseo Ahumada, con entrega de cartas en Cancillería y La Moneda (Radio Nuevo Mundo, Nuevo Poder y Telesur; la difundió Daniel Jadue). El mar 29 dic una marcha similar de las juventudes de izquierda (PC, PS, FA, MIR) salió a la misma hora desde Catedral con Ahumada y obligó a desviar la Alameda (La Tercera, Xinhua); el Gobierno anunció despliegue policial preventivo en el centro y la Embajada de EE.UU. emitió una alerta por posibles protestas. Nivel 3 basado en ese precedente; sin autorización ni recorrido publicados (revisado 1 ene, 06:54).",
+    "nota": "El Movimiento de Solidaridad con Cuba en Chile convoca la marcha para el lun 4 ene a las 18:00 en Compañía con Paseo Ahumada, con entrega de cartas en Cancillería y La Moneda (Radio Nuevo Mundo, Nuevo Poder y Telesur; la difundió Daniel Jadue). El mar 29 dic una marcha similar de las juventudes de izquierda (PC, PS, FA, MIR) salió a la misma hora desde Catedral con Ahumada y obligó a desviar la Alameda (La Tercera, Xinhua); el Gobierno anunció despliegue policial preventivo en el centro y la Embajada de EE.UU. emitió una alerta por posibles protestas. Nivel 3 basado en ese precedente; sin autorización ni recorrido publicados (revisado 1 ene, 14:52).",
     "fuente_nombre": "Radio Nuevo Mundo (dic)",
     "fuente": "https://radionuevomundo.cl/2026/12/movimiento-de-solidaridad-por-cuba-llama-al-gobierno-a-no-desconocer-el-bloqueo-y-convoca-a-marcha-el-4-de-enero/"
+  },
+  {
+    "id": "concierto-hermandad-2027-01-08",
+    "fecha": "2027-01-08",
+    "fecha_alt": null,
+    "fecha_texto": "vie 8 ene",
+    "evento": "Gran Concierto por la Hermandad 2027 («The Music Makers», de Elgar) en el Centro Cultural Estación Mapocho",
+    "tipo": "Cultural",
+    "probabilidad": "Baja",
+    "nivel": 1,
+    "impacto": "Concierto gratuito con inscripción previa dentro de Estación Mapocho (junto a Puente Cal y Canto): más público y congestión puntual en Balmaceda e Independencia al término; sin efecto esperado en la Alameda",
+    "hora": "20:00",
+    "cortes": "Sin cortes anunciados. Precedente 2026 (lun 12 ene, misma sede, 20:00): sala repleta, sin cortes de tránsito documentados.",
+    "nota": "Séptima edición, gratuita con inscripción en vibraclasica.org; más de 300 músicos y cantantes, con un coro ciudadano de 199 personas, dirigidos por Alejandra Urrutia; abre la semana de Congreso Futuro. La Tercera y Pauta la fijan el vie 8 ene a las 20:00 (una nota de G5 Noticias dice dom 10 ene). Nivel 1 basado en el precedente de 2026, sin cortes (revisado 1 ene, 14:52).",
+    "fuente_nombre": "La Tercera (dic)",
+    "fuente": "https://www.latercera.com/culto/noticia/concierto-por-la-hermandad-abre-inscripciones-gratuitas-para-su-masiva-cita-de-verano-en-estacion-mapocho/"
+  },
+  {
+    "id": "congreso-futuro-2027-01-11",
+    "fecha": "2027-01-11",
+    "fecha_alt": null,
+    "fecha_texto": "lun 11 a sáb 16 ene",
+    "evento": "Congreso Futuro 2027 en el Centro Cultural Estación Mapocho (11 al 16 ene)",
+    "tipo": "Evento masivo",
+    "probabilidad": "Baja",
+    "nivel": 1,
+    "impacto": "Encuentro gratuito de seis días dentro de Estación Mapocho: más público y vehículos oficiales en Balmaceda y el entorno de Cal y Canto; sin cortes esperados",
+    "hora": "Horario por confirmar",
+    "cortes": "Sin cortes anunciados. Primera edición en Estación Mapocho; no se encontró precedente de cortes de tránsito por Congreso Futuro en sus sedes anteriores.",
+    "nota": "Organizan el Senado, la Cámara de Diputadas y Diputados y la Fundación Encuentros del Futuro; 130 expositores de 20 países, entradas gratuitas en congresofuturo.cl; cierra el sáb 16 ene el Nobel Reinhard Genzel. Nivel 1: evento en recinto cerrado, sin plan de cortes ni precedente (revisado 1 ene, 14:52).",
+    "fuente_nombre": "The Clinic (30 nov)",
+    "fuente": "https://www.theclinic.cl/2026/11/30/para-recuperar-el-centro-de-santiago-congreso-futuro-2027-se-realizara-del-11-al-16-de-enero-en-estacion-mapocho/"
   },
   {
     "id": "perreolandia-2027-02-06",
@@ -43,7 +75,7 @@
     "impacto": "Festival masivo en el Club Hípico: congestión y posibles cortes en Blanco Encalada y Av. Club Hípico a la entrada y salida; lejos de la Alameda",
     "hora": "Horario por confirmar",
     "cortes": "Plan 2027 no publicado. Sin precedente documentado de cortes para Perreolandia 2026 (sáb 7 feb, Club Hípico). Referencias de la zona: en Metallica en el Club Hípico (abr 2022) los accesos se ordenaron por Blanco Encalada y Av. Club Hípico; en Lollapalooza 2026 (Parque O'Higgins, mar 2026) Carabineros cortó calles del entorno, incluido el cruce de Club Hípico con Blanco Encalada.",
-    "nota": "Festival confirmado para el sáb 6 feb 2027 en el Club Hípico de Santiago (solo mayores de 18, entradas en Passline); el 7 dic publicó su line-up completo (Tito el Bambino, Zion, Alexis & Fido, J King & Maximan, Yomo, Luigi 21 Plus, Jory Boy y Cruzito). Nivel por la regla general (evento masivo confirmado, sin plan oficial aún); no se encontró precedente documentado de cortes para la edición 2026 (revisado 1 ene, 06:54).",
+    "nota": "Festival confirmado para el sáb 6 feb 2027 en el Club Hípico de Santiago (solo mayores de 18, entradas en Passline); el 7 dic publicó su line-up completo (Tito el Bambino, Zion, Alexis & Fido, J King & Maximan, Yomo, Luigi 21 Plus, Jory Boy y Cruzito). Nivel por la regla general (evento masivo confirmado, sin plan oficial aún); no se encontró precedente documentado de cortes para la edición 2026 (revisado 1 ene, 14:52).",
     "fuente_nombre": "24horas (7 dic)",
     "fuente": "https://www.24horas.cl/tendencias/espectaculos/perreolandia-2027-anuncia-su-line-up-completo"
   }
